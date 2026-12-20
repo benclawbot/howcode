@@ -3,6 +3,9 @@
 
 # There are many desktop apps for coding with AI, but this one...
 
+![howcode · Project House](assets/project-house-hero.webp)
+
+
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1d7e0599-9509-48a9-948f-23dd381aedb5" />
 
 <br />
