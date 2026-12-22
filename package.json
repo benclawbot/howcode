@@ -92,7 +92,7 @@
     "@types/react": "^19.1.8",
     "@types/react-dom": "^19.1.6",
     "@types/three": "^0.183.1",
-    "@typescript/native-preview": "^7.0.0-dev.20260505.1",
+    "@typescript/native-preview": "^7.0.0-dev.20260707.2",
     "@vitejs/plugin-react": "^6.0.1",
     "concurrently": "^9.2.0",
     "electron": "41.2.1",
