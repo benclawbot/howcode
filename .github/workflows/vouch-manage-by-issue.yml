@@ -24,7 +24,7 @@ jobs:
         with:
           ref: ${{ github.event.repository.default_branch }}
 
-      - uses: mitchellh/vouch/action/manage-by-issue@v1.4.2
+      - uses: mitchellh/vouch/action/manage-by-issue@v1.5.0
         with:
           repo: ${{ github.repository }}
           issue-id: ${{ github.event.issue.number }}
